@@ -18,8 +18,11 @@
   * Identify project infrastructure
 
 ### Daniel
+Asta am ai ramas. Daca nu sti OK, mai putem rebalansa - Robert
 
-* Unknown
+* Partea II
+  * Identify activity risks
+  * Allocate resources
 
 ### Robert
 
@@ -27,6 +30,5 @@
   * Costuri
 * Partea II
   * Analyse project characteristics
-  *  Identify activity risks
 * Partea III
   * Tot
