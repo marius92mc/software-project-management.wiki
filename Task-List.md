@@ -18,7 +18,7 @@
   * [ ] Identify project infrastructure
 
 ### Daniel
-Asta am ai ramas. Daca nu sti OK, mai putem rebalansa - Robert
+Asta a mai ramas. Daca nu sti OK, mai putem rebalansa - Robert
 
 * [ ] Partea II
   * [ ] Identify activity risks
