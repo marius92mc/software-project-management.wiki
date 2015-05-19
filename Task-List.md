@@ -30,5 +30,5 @@ Asta a mai ramas. Daca nu sti OK, mai putem rebalansa - Robert
   * [ ] Costuri
 * [ ] Partea II
   * [ ] Analyse project characteristics
-* [*] Partea III
-  * [*] Tot
+* [x] Partea III
+  * [x] Tot
