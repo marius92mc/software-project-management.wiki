@@ -1,7 +1,7 @@
 ### Marius
 
 * [ ] Partea I
-  * [ ] Detalii privind solutia propusa
+  * [x] Detalii privind solutia propusa
 * [ ] Partea II
   * [ ] Identify project products and activities
   * [ ] Estimate effort for each activity
