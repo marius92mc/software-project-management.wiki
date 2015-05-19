@@ -1,6 +1,6 @@
 ### Marius
 
-* [ ] Partea I
+* [x] Partea I
   * [x] Detalii privind solutia propusa
 * [ ] Partea II
   * [ ] Identify project products and activities
