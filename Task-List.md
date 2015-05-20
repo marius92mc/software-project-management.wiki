@@ -21,7 +21,7 @@
 Asta a mai ramas. Daca nu sti OK, mai putem rebalansa - Robert
 
 * [ ] Partea II
-  * [ ] Identify activity risks
+  * [x] Identify activity risks
   * [ ] Allocate resources
 
 ### Robert
