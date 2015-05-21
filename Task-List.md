@@ -20,9 +20,9 @@
 ### Daniel
 Asta a mai ramas. Daca nu sti OK, mai putem rebalansa - Robert
 
-* [ ] Partea II
+* [x] Partea II
   * [x] Identify activity risks
-  * [ ] Allocate resources
+  * [x] Allocate resources
 
 ### Robert
 
