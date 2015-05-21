@@ -8,14 +8,14 @@
 
 ### Stefan
 
-* [ ] Partea I
-  * [ ] Obiective
-  * [ ] Motivatie
-  * [ ] Rezumat
-  * [ ] Impactul proiectului
-* [ ] Partea II
-  * [ ] Identify project scope and objectives
-  * [ ] Identify project infrastructure
+* [X] Partea I
+  * [X] Obiective
+  * [X] Motivatie
+  * [X] Rezumat
+  * [X] Impactul proiectului
+* [X] Partea II
+  * [X] Identify project scope and objectives
+  * [X] Identify project infrastructure
 
 ### Daniel
 Asta a mai ramas. Daca nu sti OK, mai putem rebalansa - Robert
